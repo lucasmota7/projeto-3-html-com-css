@@ -1,0 +1,117 @@
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #050505;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+.main-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    background: radial-gradient(circle at top right, #200b30, transparent),
+                radial-gradient(circle at bottom left, #0a192f, transparent);
+    padding: 0 8%;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo { font-weight: 800; letter-spacing: 2px; }
+.logo span { color: #ff007a; text-shadow: 0 0 10px #ff007a; }
+
+.nav-links ul { display: flex; list-style: none; }
+.nav-links ul li { margin: 0 20px; }
+.nav-links ul li a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 14px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+.nav-links ul li a:hover { color: #ff007a; }
+
+/* --- BOTÕES PADRONIZADOS (Igual ao seu "Entrar") --- */
+.btn-main {
+    background: #ff007a; /* Cor vibrante */
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 50px; /* Estilo arredondado */
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(255, 0, 122, 0.3);
+}
+
+.btn-main:hover {
+    background: #fff;
+    color: #ff007a;
+    box-shadow: 0 0 20px #ff007a;
+    transform: translateY(-3px);
+}
+
+.nav-cta { padding: 10px 20px; font-size: 13px; }
+
+/* --- CONTEÚDO HERO --- */
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 60px;
+}
+
+.hero-text h1 { font-size: 80px; line-height: 0.9; }
+.hero-text h1 span { color: #00f2ff; text-shadow: 0 0 15px #00f2ff; }
+.hero-text p { margin: 25px 0; color: #888; max-width: 400px; line-height: 1.6; }
+
+.hero-btns { display: flex; gap: 20px; }
+
+/* --- FORMULÁRIO GLASSMORPHISM --- */
+.glass-form {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    padding: 40px;
+    border-radius: 25px;
+    width: 400px;
+}
+
+.glass-form h3 { margin-bottom: 30px; font-size: 22px; text-align: center; }
+
+.input-field { margin-bottom: 20px; }
+.input-field label { display: block; font-size: 12px; color: #ff007a; margin-bottom: 8px; text-transform: uppercase; }
+
+.input-field input {
+    width: 100%;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid #333;
+    border-radius: 10px;
+    color: #fff;
+    outline: none;
+}
+
+.input-field input:focus { border-color: #00f2ff; }
+
+.login-btn { width: 100%; margin-top: 10px; font-size: 16px; }
+
+.form-footer { text-align: center; margin-top: 30px; color: #666; }
+.social-icons { margin-top: 15px; display: flex; justify-content: center; gap: 20px; }
+.social-icons a { color: #fff; font-size: 24px; transition: 0.3s; }
+.social-icons a:hover { color: #ff007a; }
